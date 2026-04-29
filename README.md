@@ -1,5 +1,5 @@
 
-# Stock Prediction MLP (Mini Project CS5990)
+# Stock Prediction GRU (Mini Project 2 CS5990)
 
 ## Setup Instructions
 Download the Kaggle Dataset "Huge Stock Market Dataset" By Boris Marjanovic:
